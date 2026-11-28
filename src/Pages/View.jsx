@@ -4,8 +4,7 @@ import Edit from '../Components/Edit'
 
 
  import axiosInstance from '../api/axiosinstace'
-import { Chart as ChartJS, ArcElement, Tooltip, Legend } from 'chart.js';
-import { Pie } from 'react-chartjs-2';
+
 import { Link } from 'react-router-dom';
 
 

@@ -1,4 +1,4 @@
-import axiosService from "../api/axiosService.JS";
+import axiosService from "../api/axiosService.jS";
 
 //save 
 export const saveTaskapi = async (taskDetails) => {
