@@ -10,6 +10,7 @@ import Home from './Pages/Home'
 import View from './Pages/View'
 import Tasks from './Pages/Tasks'
 import Chart from './Pages/Chart'
+import Pnf from './Pages/Pnf'
 
 
 
@@ -25,6 +26,7 @@ function App() {
        <Route path='/view' element={<View/>} />
       <Route path='/tasks' element={<Tasks/>} />
       <Route path='/chart' element={<Chart/>} />
+       <Route path='/*' element={<Pnf/>} />
       
     </Routes>
    
